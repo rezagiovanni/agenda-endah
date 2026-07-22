@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Surfer Girl avatar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe6ef"/>
+      <stop offset="1" stop-color="#ffb3d1"/>
+    </linearGradient>
+    <linearGradient id="board" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd0e1"/>
+      <stop offset="1" stop-color="#ff8fb8"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe9ff"/>
+      <stop offset="1" stop-color="#7fd0f5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <circle cx="100" cy="100" r="100" fill="url(#bg)"/>
+
+  <!-- sun -->
+  <circle cx="150" cy="48" r="20" fill="#ffe9a8" opacity="0.9"/>
+
+  <!-- sea -->
+  <path d="M0 150 Q50 138 100 150 T200 150 V200 H0 Z" fill="url(#sea)" opacity="0.85"/>
+  <path d="M0 165 Q50 155 100 165 T200 165 V200 H0 Z" fill="#5cc0ee" opacity="0.7"/>
+
+  <!-- surfboard -->
+  <g transform="rotate(-18 100 150)">
+    <ellipse cx="100" cy="155" rx="14" ry="40" fill="url(#board)" stroke="#f2548f" stroke-width="2"/>
+    <line x1="100" y1="120" x2="100" y2="190" stroke="#fff" stroke-width="2" opacity="0.7"/>
+  </g>
+
+  <!-- hair back -->
+  <path d="M62 78 Q60 50 100 48 Q140 50 138 78 Q150 110 132 140 L120 120 Q132 100 128 80 Q120 62 100 62 Q80 62 72 80 Q68 100 80 120 L68 140 Q50 110 62 78 Z" fill="#7a4a2f"/>
+
+  <!-- face -->
+  <circle cx="100" cy="92" r="34" fill="#ffe0c4"/>
+
+  <!-- wavy front hair -->
+  <path d="M66 86 Q60 56 100 54 Q140 56 134 86 Q126 70 100 70 Q74 70 66 86 Z" fill="#8a5436"/>
+  <path d="M66 86 Q64 100 72 112 Q70 98 80 92 Z" fill="#8a5436"/>
+  <path d="M134 86 Q136 100 128 112 Q130 98 120 92 Z" fill="#8a5436"/>
+
+  <!-- eyes -->
+  <circle cx="88" cy="92" r="5" fill="#5b3a4b"/>
+  <circle cx="112" cy="92" r="5" fill="#5b3a4b"/>
+  <circle cx="89.5" cy="90.5" r="1.6" fill="#fff"/>
+  <circle cx="113.5" cy="90.5" r="1.6" fill="#fff"/>
+
+  <!-- blush -->
+  <circle cx="80" cy="102" r="4.5" fill="#ffb3d1" opacity="0.8"/>
+  <circle cx="120" cy="102" r="4.5" fill="#ffb3d1" opacity="0.8"/>
+
+  <!-- smile -->
+  <path d="M90 104 Q100 113 110 104" fill="none" stroke="#c2507a" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- pink surf shirt collar -->
+  <path d="M80 124 Q100 132 120 124 L124 138 Q100 146 76 138 Z" fill="#ff6fa5"/>
+</svg>
